@@ -1,80 +1,31 @@
-# Hi there, I'm Jovana 👋
+# Hi, I'm Jovana 👋
 
-## About Me
+Data scientist working between industry and research. I write about machine learning and AI: what holds up in production, what's worth reading in research, and how to get from a good model to a useful one.
 
-I'm a Data Scientist passionate about transforming data into actionable insights and building intelligent systems.
-
-My background combines applied mathematics, data science, machine learning, and software engineering, allowing me to approach problems from both theoretical and practical perspectives.
-
-Currently, I work on data-driven solutions involving:
-
-- Machine Learning
-- Deep Learning
-- Data Science
-- Data Analytics
-- Predictive Modeling
-- MLOps
-- Data Engineering
+🌐 [jovanailin.github.io](https://jovanailin.github.io) · 💼 [LinkedIn](https://www.linkedin.com/in/jovanailin/) · 📧 jovanailin@gmail.com
 
 ---
 
-## Tech Stack
+## About me
 
-### Programming
-- Python
-- SQL
+My background combines applied mathematics, data science, machine learning and software engineering, so I approach problems from both the theoretical and the practical side.
 
-### Data Science & Machine Learning
-- Pandas
-- NumPy
-- Scikit-Learn
-- TensorFlow
-- PyTorch
-- XGBoost
+I work on machine learning and deep learning, predictive modeling, data analytics, MLOps and data engineering.
 
-### Data Visualization
-- Matplotlib
-- Seaborn
-- Power BI
+## Tech stack
 
-### Databases
-- SQL Server
-- PostgreSQL
+| Area | Tools |
+|---|---|
+| Programming | Python, SQL |
+| Data science & ML | pandas, NumPy, scikit-learn, XGBoost, TensorFlow, PyTorch |
+| Visualization | Matplotlib, Seaborn, Power BI |
+| Databases | SQL Server, PostgreSQL |
+| Cloud & tools | Azure Machine Learning, Git, GitHub, Jupyter |
 
-### Cloud & Tools
-- Azure Machine Learning
-- Git
-- GitHub
-- Jupyter Notebook
+## Interests
 
----
+Machine learning · Deep learning · Time series forecasting · Computer vision · NLP · Recommendation systems · Optimization · Applied mathematics
 
-## Areas of Interest
+## Currently learning
 
-- Machine Learning
-- Deep Learning
-- Computer Vision
-- Natural Language Processing
-- Recommendation Systems
-- Time Series Forecasting
-- Optimization
-- Applied Mathematics
-
----
-
-## Currently Learning
-
-- Advanced Deep Learning
-- Generative AI
-- Large Language Models (LLMs)
-- MLOps & Model Deployment
-- Azure AI Services
-
----
-
-## Connect With Me
-
-📧 Email: jovanailin@gmail.com
-
-💼 LinkedIn:
-https://www.linkedin.com/in/jovanailin/
+Advanced deep learning · Generative AI and LLMs · MLOps and model deployment · Azure AI services
