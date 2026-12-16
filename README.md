@@ -2,7 +2,7 @@
 
 Data scientist working between industry and research. I write about machine learning and AI: what holds up in production, what's worth reading in research, and how to get from a good model to a useful one.
 
-🌐 [jovanailin.com]([https://jovanailin.github.io](https://jovanailin.com)) · 💼 [LinkedIn](https://www.linkedin.com/in/jovanailin/) · 📧 jovanailin@gmail.com
+🌐 [jovanailin.com](https://jovanailin.com) · 💼 [LinkedIn](https://www.linkedin.com/in/jovanailin/) · 📧 jovanailin@gmail.com
 
 ---
 
